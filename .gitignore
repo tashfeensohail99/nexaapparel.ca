@@ -1,0 +1,10 @@
+# Keep internal planning/design material out of the public deploy repo
+mockup/
+WEBSITE-PLAN.md
+DEPLOY.md
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" width="140" height="140">
+  <title>Nexa Apparel Company — Emblem / Seal</title>
+  <polygon points="70,10 122,40 122,100 70,130 18,100 18,40" fill="none" stroke="#C8A24A" stroke-width="2.6"/>
+  <polygon points="70,18 115,44 115,96 70,122 25,96 25,44" fill="none" stroke="#C8A24A" stroke-width="1"/>
+  <rect x="52" y="45" width="8.5" height="40" rx="1" fill="#0F2A44"/>
+  <rect x="79.5" y="45" width="8.5" height="40" rx="1" fill="#0F2A44"/>
+  <polygon points="52,45 56,45 88,85 84,85" fill="#C8A24A"/>
+  <text x="70" y="105" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8" letter-spacing="2.6" fill="#0F2A44" font-weight="600">NEXA</text>
+  <text x="70" y="115" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="4.6" letter-spacing="2" fill="#C8A24A" font-weight="600">EST. 2026 · CANADA</text>
+</svg>

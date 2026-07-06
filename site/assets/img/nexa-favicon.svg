@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <title>Nexa Apparel Company — Favicon / App Tile</title>
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#0F2A44" stroke="#C8A24A" stroke-width="1.5"/>
+  <rect x="41" y="34" width="10" height="52" rx="1" fill="#FFFFFF"/>
+  <rect x="69" y="34" width="10" height="52" rx="1" fill="#FFFFFF"/>
+  <polygon points="41,34 46,34 79,86 74,86" fill="#C8A24A"/>
+</svg>
