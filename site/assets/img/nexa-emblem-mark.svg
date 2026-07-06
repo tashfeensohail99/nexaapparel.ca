@@ -4,6 +4,7 @@
   <polygon points="70,18 115,44 115,96 70,122 25,96 25,44" fill="none" stroke="#C8A24A" stroke-width="1"/>
   <rect x="52" y="44" width="8.5" height="40" rx="1" fill="#F2F4F7"/>
   <rect x="79.5" y="44" width="8.5" height="40" rx="1" fill="#F2F4F7"/>
-  <polygon points="52,44 56,44 88,84 84,84" fill="#C8A24A"/>
+  <polygon points="52,44 56.25,44 83.75,84 79.5,84" fill="#D8B463"/>
+  <polygon points="56.25,44 60.5,44 88,84 83.75,84" fill="#B78A32"/>
   <text x="70" y="107" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="9.5" letter-spacing="3.5" fill="#FFFFFF" font-weight="600">NEXA</text>
 </svg>
