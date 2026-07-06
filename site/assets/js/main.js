@@ -22,15 +22,22 @@
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 
-  // Scroll reveal
-  var reveals = document.querySelectorAll('.reveal');
+  // Scroll reveal (progressive enhancement — content is never left hidden)
+  var reveals = [].slice.call(document.querySelectorAll('.reveal'));
   if ('IntersectionObserver' in window && reveals.length) {
-    var io = new IntersectionObserver(function (entries) {
+    var io = new IntersectionObserver(function (entries, obs) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        if (en.isIntersecting) { en.target.classList.add('in'); obs.unobserve(en.target); }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
     reveals.forEach(function (el) { io.observe(el); });
+    // Safety net: reveal anything already on-screen (covers observer races / very tall viewports)
+    var revealInView = function () {
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      reveals.forEach(function (el) { if (el.getBoundingClientRect().top < vh) el.classList.add('in'); });
+    };
+    revealInView();
+    window.addEventListener('load', revealInView);
   } else {
     reveals.forEach(function (el) { el.classList.add('in'); });
   }
