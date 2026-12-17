@@ -2,7 +2,6 @@
 :{$PORT:80} {
 	root * /srv
 	encode gzip zstd
-	try_files {path} {path}/ =404
 	file_server
 	handle_errors {
 		rewrite * /404.html
